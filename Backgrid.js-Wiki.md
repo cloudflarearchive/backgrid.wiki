@@ -1,0 +1,1 @@
+This is a public Wiki. Please feel free to add anything related to Backgrid.js that's worth noting.
