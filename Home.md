@@ -1,7 +1,12 @@
 This is a public Wiki. Please feel free to add anything related to Backgrid.js that's worth noting.
 
 ### Extensions
-- [backgrid-infinator](https://github.com/bhvaleri/backgrid-infinator)
+- [backgrid-filter](https://github.com/wyuenho/backgrid-filter)
+- [backgrid-moment-cell](https://github.com/wyuenho/backgrid-moment-cell)
+- [backgrid-paginator](https://github.com/wyuenho/backgrid-paginator)
+- [backgrid-select-all](https://github.com/wyuenho/backgrid-select-all)
+- [backgrid-select2-cell](https://github.com/wyuenho/backgrid-select2-cell)
+- [backgrid-text-cell](https://github.com/wyuenho/backgrid-text-cell)
 
 ### Who's using Backgrid?
 - Are you using Backgrid? Add your link here!
