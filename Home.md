@@ -7,6 +7,7 @@ This is a public Wiki. Please feel free to add anything related to Backgrid.js t
 - [backgrid-select-all](https://github.com/wyuenho/backgrid-select-all)
 - [backgrid-select2-cell](https://github.com/wyuenho/backgrid-select2-cell)
 - [backgrid-text-cell](https://github.com/wyuenho/backgrid-text-cell)
+- [backgrid-select-filter](http://amiliaapp.github.io/backgrid-select-filter/)
 
 ### Who's using Backgrid?
 - Are you using Backgrid? Add your link here!
