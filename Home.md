@@ -13,4 +13,4 @@ This is a public Wiki. Please feel free to add anything related to Backgrid.js t
 ### Who's using Backgrid?
 - Are you using Backgrid? Add your link here!
 
-- [KeeyTwo Light Blue Dashboard](http://keeptwo.com/)
+- [Flat Logic Light Blue Dashboard](http://flatlogic.com/)
