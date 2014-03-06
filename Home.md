@@ -10,6 +10,8 @@ This is a public Wiki. Please feel free to add anything related to Backgrid.js t
 - [backgrid-select-filter](http://amiliaapp.github.io/backgrid-select-filter/)
 - [backgrid-object-cell](http://amiliaapp.github.io/backgrid-object-cell/)
 
+https://github.com/search?q=backgrid
+
 ### Who's using Backgrid?
 - Are you using Backgrid? Add your link here!
 
