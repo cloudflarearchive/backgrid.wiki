@@ -13,7 +13,8 @@ This is a public Wiki. Please feel free to add anything related to Backgrid.js t
 https://github.com/search?q=backgrid
 
 ### Who's using Backgrid?
-- Are you using Backgrid? Add your link here!
+
+Are you using Backgrid? Add your link here!
 
 - [Disqus](http://disqus.com/)
 - [Cloudflare](https://www.cloudflare.com/)
