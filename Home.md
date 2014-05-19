@@ -16,3 +16,6 @@ https://github.com/search?q=backgrid
 - Are you using Backgrid? Add your link here!
 
 - [Flat Logic Light Blue Dashboard](http://flatlogic.com/)
+- [Disqus](http://disqus.com/)
+- [Cloudflare](https://www.cloudflare.com/)
+- [backplane](http://thebackplane.com/)
