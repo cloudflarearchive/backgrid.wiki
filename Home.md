@@ -19,4 +19,6 @@ Are you using Backgrid? Add your link here!
 - [Disqus](http://disqus.com/)
 - [Cloudflare](https://www.cloudflare.com/)
 - [backplane](http://thebackplane.com/)
+- [HuffingtonPost](http://www.huffingtonpost.com/)
+- [Kiva](http://www.kiva.org/)
 - [Flat Logic Light Blue Dashboard](http://flatlogic.com/)
