@@ -22,3 +22,4 @@ Are you using Backgrid? Add your link here!
 - [HuffingtonPost](http://www.huffingtonpost.com/)
 - [Kiva](http://www.kiva.org/)
 - [Flat Logic Light Blue Dashboard](http://flatlogic.com/)
+- [Trunk Club](https://github.com/trunkclub/backgrid-sum)
