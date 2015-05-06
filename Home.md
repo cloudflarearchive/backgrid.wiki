@@ -9,6 +9,10 @@ This is a public Wiki. Please feel free to add anything related to Backgrid.js t
 - [backgrid-text-cell](https://github.com/wyuenho/backgrid-text-cell)
 - [backgrid-select-filter](http://amiliaapp.github.io/backgrid-select-filter/)
 - [backgrid-object-cell](http://amiliaapp.github.io/backgrid-object-cell/)
+- [backgrid-sizeable-columns](https://github.com/FortesSolutions/backgrid-sizeable-columns)
+- [backgrid-grouped-columns](https://github.com/FortesSolutions/backgrid-grouped-columns)
+- [backgrid-orderable-columns](https://github.com/FortesSolutions/backgrid-orderable-columns)
+- [Backgrid.ColumnManager](https://github.com/WRidder/Backgrid.ColumnManager)
 
 https://github.com/search?q=backgrid
 
