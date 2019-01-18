@@ -30,3 +30,4 @@ Are you using Backgrid? Add your link here!
 - [Acquisio](http://www.acquisio.com/)
 - [Practice Ignition](http://www.practiceignition.com/)
 - [eknowit](http://www.eknowit.com/)
+- [Grenadine Event Manager](https://events.grenadine.co/)
